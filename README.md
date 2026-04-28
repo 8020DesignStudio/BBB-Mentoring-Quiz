@@ -36,6 +36,13 @@ The quiz tests knowledge of:
 **8020 Design Studio**
 www.the8020.in
 
+## License
+
+All code and content in this repository are proprietary to 8020 Design Studio.
+Unauthorized copying, modification, or distribution is prohibited.
+
+© 2026 8020 Design Studio. All rights reserved.
+
 ---
 
 ## Accessing Online (GitHub Pages)
